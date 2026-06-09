@@ -1,5 +1,5 @@
-# MODENO - Men's Fashion Store Flutter App
-
+#  Fashion Store Flutter App
+team: Mohammad kmail, Alaa Hantouli, Reem sholi
 مشروع Flutter كامل لواجهة متجر ملابس رجالي بتصميم Dark عصري.
 
 ## الصفحات
